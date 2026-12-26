@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WebSurface</title>
+<meta name="description" content="WebSurface crée des sites web pour les entreprises et s'occupe de leur référencement (SEO) pour qu'elles soient trouvées sur Google.">
+<link rel="canonical" href="https://websurface.ca/">
+<meta property="og:title" content="WebSurface : sites web et référencement">
+<meta property="og:description" content="On bâtit votre site web et on aide vos clients à le trouver.">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sun:#ffd43b;--sea:#1a35c4;--deep:#0f1f80;--ink:#0c1650;--ring:#ff5136;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(34px,5.2vw,60px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:24px;line-height:1.15}
+p{margin:0;max-width:62ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(16px,calc((100% - 1200px)/2),5vw)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:6px;border:0;background:var(--sea);color:#fff;font:600 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--deep)}.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px}
+:focus-visible{outline:3px solid var(--ring);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--sun)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding:16px max(16px,calc((100% - 1200px)/2),5vw)}
+nav a{text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
+nav .logo{font:700 25px "Familjen Grotesk",sans-serif;letter-spacing:-.03em;margin-right:auto}
+#lang{min-height:44px;min-width:44px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:none;color:inherit;font:600 16px Figtree,sans-serif;cursor:pointer}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;align-items:end;padding:clamp(20px,3.5vw,48px) max(16px,calc((100% - 1200px)/2),5vw) 0}
+.hero p{font-size:19px;margin-bottom:20px}.acts{display:flex;flex-wrap:wrap;gap:12px}
+.sea{display:block;width:100%;height:clamp(330px,44vw,600px);margin-top:-6px}
+.bob{animation:bob 6s ease-in-out infinite;transform-origin:720px 230px}
+@keyframes bob{50%{transform:translateY(9px) rotate(-1.4deg)}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}nav .hide{display:none}}
+</style>
+<header class="top">
+<nav aria-label="Navigation">
+<a class="logo" href="#accueil">WebSurface</a>
+<a class="hide" href="#services">Services</a>
+<a class="hide" href="#referencement" data-en="SEO">Référencement</a>
+<a class="hide" href="#etapes" data-en="How it works">Étapes</a>
+<a href="#contact" data-en="Contact">Contact</a>
+<button id="lang" type="button" aria-label="Switch to English">EN</button>
+</nav>
+<div class="hero" id="accueil">
+<h1 data-en="We build your website and help your customers find it.">On bâtit votre site web et on aide vos clients à le trouver.</h1>
+<div>
+<p data-en="WebSurface creates websites for businesses that need one, then handles the SEO so they show up on Google.">WebSurface crée des sites pour les entreprises qui en ont besoin, puis s’occupe du référencement pour qu’elles ressortent sur Google.</p>
+<div class="acts"><a class="btn" href="#contact" data-en="Request a quote">Demander une soumission</a><a class="btn alt" href="#referencement" data-en="What is SEO?">C’est quoi, le référencement?</a></div>
+</div>
+</div>
+<svg class="sea" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Un site web flotte à la surface grâce à une bouée pendant que d'autres sites coulent">
+<defs>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f56ea"/><stop offset="1" stop-color="#0f1f80"/></linearGradient>
+<clipPath id="r"><path d="M530 250a190 40 0 0 0 380 0v26a190 46 0 0 1-380 0z"/></clipPath>
+</defs>
+<circle cx="1130" cy="190" r="130" fill="#fff3b8"/>
+<path d="M0 232q90-34 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0V620H0z" fill="#6f95ff"/>
+<g class="bob">
+<ellipse cx="720" cy="262" rx="190" ry="40" fill="#d93a22"/>
+<g>
+<rect x="580" y="40" width="280" height="270" rx="12" fill="#fff"/>
+<path d="M848 40a12 12 0 0 1 12 12V310H820V40z" fill="#dfe6ff"/>
+<path d="M580 74V52a12 12 0 0 1 12-12H848a12 12 0 0 1 12 12v22z" fill="#0c1650"/>
+<circle cx="600" cy="57" r="5" fill="#ff5136"/><circle cx="617" cy="57" r="5" fill="#ffd43b"/><circle cx="634" cy="57" r="5" fill="#fff"/>
+<rect x="654" y="49" width="190" height="16" rx="8" fill="#fff"/><text x="664" y="61.500" font-family="Figtree,sans-serif" font-size="12" font-weight="600" fill="#0c1650">votre-entreprise.ca</text>
+<rect x="602" y="94" width="112" height="16" rx="3" fill="#0c1650"/><rect x="602" y="118" width="84" height="16" rx="3" fill="#0c1650"/>
+<rect x="602" y="146" width="104" height="7" rx="3" fill="#a9b8ee"/><rect x="602" y="160" width="90" height="7" rx="3" fill="#a9b8ee"/>
+<rect x="602" y="180" width="66" height="22" rx="4" fill="#ff5136"/>
+<rect x="732" y="94" width="106" height="108" rx="6" fill="#ffd43b"/><circle cx="808" cy="122" r="13" fill="#fff"/><path d="M732 180l34-40 26 28 16-16 30 32v12a6 6 0 0 1-6 6h-94a6 6 0 0 1-6-6z" fill="#1a35c4"/>
+</g>
+<path d="M530 250a190 40 0 0 0 380 0v26a190 46 0 0 1-380 0z" fill="#ff5136"/>
+<g clip-path="url(#r)"><path d="M572 240h46l8 100h-50zM697 240h46v100h-46zM822 240h46l-4 100h-50z" fill="#fff"/></g>
+<path d="M530 262a190 46 0 0 0 380 0v14a190 46 0 0 1-380 0z" fill="#0c1650" opacity=".18"/>
+</g>
+<path d="M0 336q90 28 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0V620H0z" fill="url(#w)"/>
+<g fill="#5b7cf5">
+<g transform="translate(400 392) rotate(-14)"><rect width="150" height="112" rx="8"/><path d="M0 20V8a8 8 0 0 1 8-8h134a8 8 0 0 1 8 8v12z" fill="#2440b8"/><path d="M16 38h60v9H16zM16 56h84v6H16zM16 70h70v6H16z" fill="#2440b8"/></g>
+<g transform="translate(900 410) rotate(12)" opacity=".8"><rect width="140" height="104" rx="8"/><path d="M0 20V8a8 8 0 0 1 8-8h124a8 8 0 0 1 8 8v12z" fill="#2440b8"/><path d="M16 36h44v50H16zM72 40h50v7H72zM72 56h38v6H72z" fill="#2440b8"/></g>
+<g transform="translate(655 500) rotate(6)" opacity=".5"><rect width="128" height="96" rx="8"/><path d="M0 18V8a8 8 0 0 1 8-8h112a8 8 0 0 1 8 8v10z" fill="#2440b8"/></g>
+<g transform="translate(130 470) rotate(20)" opacity=".55"><rect width="128" height="96" rx="8"/><path d="M0 18V8a8 8 0 0 1 8-8h112a8 8 0 0 1 8 8v10z" fill="#2440b8"/></g>
+<g transform="translate(1210 480) rotate(-18)" opacity=".55"><rect width="128" height="96" rx="8"/><path d="M0 18V8a8 8 0 0 1 8-8h112a8 8 0 0 1 8 8v10z" fill="#2440b8"/></g>
+</g>
+<g fill="none" stroke="#a9bdff" stroke-width="3"><circle cx="575" cy="380" r="8"/><circle cx="590" cy="355" r="5"/><circle cx="880" cy="395" r="7"/><circle cx="868" cy="372" r="4"/><circle cx="735" cy="475" r="6"/><circle cx="300" cy="455" r="7"/><circle cx="1195" cy="455" r="6"/></g>
+<g fill="#ffd43b"><path d="M250 380q26-20 52 0q-26 20-52 0zl-18-13v26z"/><path d="M1130 372q-24-18-48 0q24 18 48 0zl16-12v24z"/><path d="M800 452q-22-16-44 0q22 16 44 0zl15-11v22z"/></g>
+</svg>
+</header>
+
+<style>
+#services{background:var(--deep);color:#fff}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,88px);margin-top:44px}
+.two>div{border-top:3px solid var(--sun);padding-top:22px}
+.two h3{font-size:32px;margin-bottom:12px}
+.two ul{list-style:none;padding:0;margin:22px 0 0}.two li{padding:12px 0;border-top:1px solid #4a5cc0}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services">
+<h2 data-en="Two jobs, one team">Deux métiers, une seule équipe</h2>
+<div class="two">
+<div><h3 data-en="Website creation">Création de sites web</h3>
+<p data-en="A clear site that says what you do, where you are and how to reach you.">Un site clair qui dit ce que vous faites, où vous êtes et comment vous joindre.</p>
+<ul><li data-en="Design made for your business">Design fait pour votre entreprise</li><li data-en="Easy to use on phones as well as computers">Facile à utiliser au téléphone comme à l’ordinateur</li><li data-en="Pages for your services, photos and contact details">Pages pour vos services, vos photos et vos coordonnées</li><li data-en="In French, English or both">En français, en anglais ou dans les deux langues</li></ul></div>
+<div><h3 data-en="SEO">Référencement (SEO)</h3>
+<p data-en="The work that helps Google understand your site and show it to the right people.">Le travail qui aide Google à comprendre votre site et à le montrer aux bonnes personnes.</p>
+<ul><li data-en="Research into the words your customers type">Recherche des mots que vos clients tapent</li><li data-en="Page titles, text and structure improved">Titres, textes et structure des pages améliorés</li><li data-en="Google Business Profile set up for local searches">Fiche d’établissement Google pour les recherches locales</li><li data-en="Tracking of visits and rankings">Suivi des visites et des positions</li></ul></div>
+</div>
+</section>
+
+<style>
+.seo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,80px);margin-top:32px}
+.seo label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;padding:15px 0;border-top:1px solid #c9d0ee;cursor:pointer}
+.seo input{width:26px;height:26px;margin:0;accent-color:var(--sea)}
+.seo b{display:block;font-size:18px}
+.tank{position:relative;min-height:440px;background:linear-gradient(var(--sun) 0 21%,#2f56ea 21%,var(--deep));border-radius:10px;overflow:hidden;color:#fff}
+.tank i{position:absolute;right:16px;font:600 15px Figtree,sans-serif}
+.site{position:absolute;left:9%;width:min(58%,250px);top:74%;background:#fff;color:var(--ink);border-radius:8px;overflow:hidden;transition:top .8s cubic-bezier(.3,1.3,.5,1)}
+.site:before{content:"";display:block;height:16px;background:var(--ink)}
+.site div{padding:10px 14px 14px;line-height:1.3}.site strong{color:var(--sea);display:block}.site span{font-size:14px}
+.site:after{content:"";display:block;height:12px;background:repeating-linear-gradient(90deg,var(--ring) 0 34px,#fff 34px 52px)}
+.note{font-size:15px;margin-top:14px}
+@media(max-width:760px){.seo{grid-template-columns:minmax(0,1fr)}.tank{min-height:380px}}
+</style>
+<section class="band" id="referencement">
+<h2 data-en="SEO is what brings your site to the surface">Le référencement, c’est ce qui fait remonter votre site</h2>
+<p style="margin-top:18px" data-en="When someone searches for a plumber or a restaurant, Google picks which sites to show first. SEO (search engine optimization) improves your site so it has a better chance of being one of them. Tick the tasks to see the idea.">Quand quelqu’un cherche un plombier ou un restaurant, Google choisit quels sites montrer en premier. Le référencement améliore le vôtre pour qu’il ait de meilleures chances d’en faire partie. Cochez les tâches pour voir l’idée.</p>
+<div class="seo">
+<div id="tasks">
+<label><input type="checkbox" id="t1" checked><span><b data-en="The right words">Les bons mots</b><span data-en="Your pages use the terms your customers search for.">Vos pages utilisent les termes que vos clients cherchent.</span></span></label>
+<label><input type="checkbox" id="t2"><span><b data-en="A fast site">Un site rapide</b><span data-en="Pages open quickly, even on mobile data.">Les pages s’ouvrent vite, même sur le réseau cellulaire.</span></span></label>
+<label><input type="checkbox" id="t3"><span><b data-en="Your Google profile">Votre fiche Google</b><span data-en="Your hours, address and photos appear on Google Maps.">Vos heures, votre adresse et vos photos sont sur Google Maps.</span></span></label>
+<label><input type="checkbox" id="t4"><span><b data-en="Useful content">Du contenu utile</b><span data-en="Your site answers the questions people really ask.">Votre site répond aux questions que les gens se posent.</span></span></label>
+<label><input type="checkbox" id="t5"><span><b data-en="Links to your site">Des liens vers votre site</b><span data-en="Partners, directories and local media mention you.">Des partenaires, des répertoires et des médias locaux parlent de vous.</span></span></label>
+</div>
+<div><div class="tank" aria-hidden="true"><i style="top:12px;color:var(--ink)" data-en="Seen first">Vu en premier</i><i style="bottom:14px" data-en="Hard to find">Difficile à trouver</i><div class="site" id="site"><div><strong data-en="Your business">Votre entreprise</strong><span>votre-entreprise.ca</span></div></div></div>
+<p class="note" data-en="Simplified illustration. Google decides the rankings, so nobody can honestly guarantee first place.">Illustration simplifiée. C’est Google qui décide du classement&nbsp;: personne ne peut honnêtement garantir la première place.</p></div>
+</div>
+</section>
+
+<style>
+#etapes{background:var(--sun)}
+ol{list-style:none;counter-reset:s;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+ol li{counter-increment:s}ol li:before{content:counter(s);display:block;font:700 64px/1 "Familjen Grotesk",sans-serif;color:var(--sea);margin-bottom:12px}
+ol h3{margin-bottom:8px}
+@media(max-width:860px){ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){ol{grid-template-columns:minmax(0,1fr);gap:24px}}
+details{border-top:1px solid #c9d0ee;padding:4px 0}details:last-child{border-bottom:1px solid #c9d0ee}
+summary{cursor:pointer;font:600 20px/1.3 "Familjen Grotesk",sans-serif;padding:16px 0}details p{padding-bottom:20px}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 64px}@media(max-width:760px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="etapes">
+<h2 data-en="From first call to visitors">Du premier appel aux premières visites</h2>
+<ol>
+<li><h3 data-en="We talk">On se parle</h3><p data-en="You tell us about your business, your customers and what you need.">Vous nous parlez de votre entreprise, de vos clients et de vos besoins.</p></li>
+<li><h3 data-en="We design">On dessine</h3><p data-en="You see what the site will look like and ask for changes.">Vous voyez à quoi le site va ressembler et demandez des changements.</p></li>
+<li><h3 data-en="We launch">On lance</h3><p data-en="We build the site, test it and put it on your domain.">On bâtit le site, on le teste et on le met sur votre domaine.</p></li>
+<li><h3 data-en="We get you found">On fait remonter</h3><p data-en="We work on SEO and show you what is improving.">On travaille le référencement et on vous montre ce qui s’améliore.</p></li>
+</ol>
+</section>
+
+<section class="band faq">
+<h2 data-en="Common questions">Questions fréquentes</h2>
+<div>
+<details open><summary data-en="How much does a site cost?">Combien coûte un site?</summary><p data-en="It depends on the number of pages and features. Describe your project and you’ll get a quote before any work starts.">Ça dépend du nombre de pages et des fonctions. Décrivez votre projet et vous recevrez une soumission avant le début des travaux.</p></details>
+<details><summary data-en="I already have a site. Can you just do the SEO?">J’ai déjà un site. Pouvez-vous faire seulement le référencement?</summary><p data-en="Yes. We start by looking at what is holding your current site back.">Oui. On commence par regarder ce qui nuit à votre site actuel.</p></details>
+<details><summary data-en="How long does SEO take?">Combien de temps prend le référencement?</summary><p data-en="Often several months. It depends on your competition, your area and the state of your site.">Souvent plusieurs mois. Ça dépend de la concurrence, de votre région et de l’état de votre site.</p></details>
+<details><summary data-en="Is SEO the same as Google ads?">Est-ce la même chose que la publicité Google?</summary><p data-en="No. Ads stop when you stop paying. SEO improves your place in the regular, unpaid results.">Non. La publicité arrête quand vous arrêtez de payer. Le référencement améliore votre place dans les résultats ordinaires, non payés.</p></details>
+</div>
+</section>
+
+<style>
+#contact{background:var(--sea);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px clamp(32px,6vw,88px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}form>.w{grid-column:1/-1}
+form label{font-weight:600;display:block}
+form input,form select,form textarea{display:block;width:100%;min-height:48px;margin-top:6px;padding:10px 12px;border:0;border-radius:6px;background:#fff;color:var(--ink);font:16px Figtree,sans-serif}
+#contact :focus-visible{outline-color:var(--sun)}
+#contact .btn{background:var(--sun);color:var(--ink)}#contact .btn:hover{background:#fff}
+#out{background:var(--deep);padding:20px;border-radius:8px}#out pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 Figtree,sans-serif;margin:14px 0}
+footer{background:var(--deep);color:#fff;padding:28px max(16px,calc((100% - 1200px)/2),5vw);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+@media(max-width:760px){#contact{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact">
+<div><h2 data-en="Tell us about your project">Parlez-nous de votre projet</h2>
+<p style="margin:18px 0" data-en="A few lines are enough to get started. You can also write to us directly:">Quelques lignes suffisent pour commencer. Vous pouvez aussi nous écrire directement&nbsp;:</p>
+<p><a href="mailto:contact@websurface.ca" style="font-size:20px;font-weight:600">contact@websurface.ca</a></p></div>
+<form id="f">
+<label><span data-en="Your name">Votre nom</span><input id="nom" autocomplete="name" required></label>
+<label><span data-en="Business">Entreprise</span><input id="ent" autocomplete="organization"></label>
+<label><span data-en="Email">Courriel</span><input id="mail" type="email" autocomplete="email" required></label>
+<label><span data-en="What you need">Votre besoin</span><select id="besoin"><option value="1" data-en="Website and SEO">Site web et référencement</option><option value="2" data-en="Website only">Site web seulement</option><option value="3" data-en="SEO only">Référencement seulement</option></select></label>
+<label class="w"><span data-en="Your project">Votre projet</span><textarea id="msg" rows="5" required></textarea></label>
+<div class="w"><button class="btn" data-en="Prepare my email">Préparer mon courriel</button></div>
+<div class="w" id="out" hidden role="status"><strong data-en="Your message is ready. Send it to contact@websurface.ca.">Votre message est prêt. Envoyez-le à contact@websurface.ca.</strong><pre id="txt"></pre><div class="acts"><a class="btn" id="go" href="mailto:contact@websurface.ca" data-en="Open in my email app">Ouvrir dans mon courriel</a><button type="button" class="btn" id="cp" data-en="Copy message">Copier le message</button></div></div>
+</form>
+</section>
+<footer><strong>WebSurface</strong><span data-en="Websites and SEO for businesses">Sites web et référencement pour les entreprises</span><span>websurface.ca</span></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=[...document.querySelectorAll('[data-en]')];
+all.forEach(e=>e.dataset.fr=e.textContent);
+let en=false;
+const setLang=v=>{en=v;all.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.fr);document.documentElement.lang=en?'en-CA':'fr-CA';$('lang').textContent=en?'FR':'EN';$('lang').setAttribute('aria-label',en?'Passer au français':'Switch to English');try{localStorage.setItem('ws-lang',en?'en':'fr')}catch{}};
+$('lang').onclick=()=>{setLang(!en);$('out').hidden=true};
+try{if(localStorage.getItem('ws-lang')==='en')setLang(true)}catch{}
+const boxes=[...document.querySelectorAll('#tasks input')],rise=()=>{$('site').style.top=[74,62,48,34,20,4][boxes.filter(b=>b.checked).length]+'%'};
+$('tasks').addEventListener('change',rise);rise();
+$('f').onsubmit=e=>{e.preventDefault();
+ const L=en?['Name','Business','Email','Need']:['Nom','Entreprise','Courriel','Besoin'],s=$('besoin');
+ const t=[[L[0],$('nom').value],[L[1],$('ent').value],[L[2],$('mail').value],[L[3],s.options[s.selectedIndex].text]].filter(r=>r[1]).map(r=>r.join(': ')).join('\n')+'\n\n'+$('msg').value;
+ $('txt').textContent=t;$('go').href='mailto:contact@websurface.ca?subject='+encodeURIComponent(en?'Quote request':'Demande de soumission')+'&body='+encodeURIComponent(t);$('out').hidden=false};
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('txt').textContent);$('cp').textContent=en?'Copied':'Copié'}catch{getSelection().selectAllChildren($('txt'))}};
+}
+</script>
+</body>
+</html>

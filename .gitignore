@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local files
+node_modules/
+.wrangler/
+.dev.vars
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
